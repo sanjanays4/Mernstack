@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2 id="demo">  JAVASCRIPT OUTPUT STATEMENTS </h2>
+    <script>
+        console.log("Writing in console")
+        document.write("Hello World!")
+        //alert("This is an alert box!")
+        document.getElementById("demo").innerHTML = "This is demo text"
+    </script>
+
+    <p id="data"></p>
+    <button onclick="changeText()">change</button>
+    <script>
+        function changeText(){
+            document.getElementById("data").innerHTML = "Text changed!"
+            console.log("button clicked")
+        }
+    </script>
+
+    <!-- datatypes -->
+     <script>
+        let num=7; //number
+        var array=[1,2,3,4,5,6,7,8,9,10]; //array
+        const name="username" //string
+        var userlogin=true //boolean
+        const object={name:"user",email:"user@gmail.com",phone:123456789} //object
+
+        document.write("<br>")
+        document.write(num)
+        document.write("<br>")
+        document.write(array)
+        document.write("<br>")
+        document.write(name)
+        document.write("<br>")
+        document.write(userlogin)
+        document.write("<br>")
+        // document.write(object)
+        // document.write("<br>")
+
+        console.log(typeof num)
+        console.log(typeof array)
+        console.log(typeof name)
+        console.log(typeof userlogin)
+        console.log(typeof object)
+
+        document.write("my name is "+name)//concatenation
+     </script>
+       
+       <!--day 3-->
+     <script>
+        let a = 10
+        let b = 5
+        document.write("<br>")
+        document.write(a+b)
+        document.write("<br>")
+        document.write(a-b)
+        document.write("<br>")
+        document.write(a*b)
+        document.write("<br>")
+        document.write(a/b)
+        document.write("<br>")
+        document.write(a%b)
+        document.write("<br>")
+        document.write(a**b)
+     </script>
+
+     <script>
+        let temperature = 35
+        if(temperature>30){
+            document.write("<br>")
+            document.write("It's a hot day")
+        }
+        else if(temperature>=20 && temperature<=30){
+            document.write("<br>")
+            document.write("It's a normal day")
+        }
+        else{
+            document.write("<br>")
+            document.write("It's a cold day")
+        }
+
+        // let count = 0;
+        // while(count<3){
+        //     console.log("Count:", count)
+        //     count++
+        // }
+        
+     </script>
+</body>
+</html>
